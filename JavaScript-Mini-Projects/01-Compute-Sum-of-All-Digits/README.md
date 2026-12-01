@@ -2,9 +2,11 @@
 
 A beginner-friendly JavaScript DOM project that scans user-entered text, identifies each individual digit (`0`–`9`), adds the digit values, and displays the result.
 
-## Result screenshot
+## Result preview
 
-![Compute Sum of All Digits - result preview](screenshots/digit-sum-result.png)
+![Compute Sum of All Digits - result preview](screenshots/result-preview.svg)
+
+This preview illustrates the sample calculation: `a1b2c3d4` produces `10`.
 
 ## Example
 
