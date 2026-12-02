@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter Using Free API</title>
+    <style>
+        * { padding: 0; margin: 0; }
+        body { background-color: bisque; }
+        .head {
+            width: 80%; background-color: rgb(90, 3, 148); color: whitesmoke;
+            padding: 10px; text-align: center; margin: 25px auto;
+        }
+        .currencyList, .textboxes {
+            width: 80%; display: flex; margin: 20px auto;
+            justify-content: space-evenly;
+        }
+        .textboxes input {
+            position: relative; width: 38%; border: none; background-color: azure;
+            padding: 10px; font-size: 1rem; color: rgb(5, 148, 196);
+        }
+        .textboxes input:focus { border: none; outline: none; }
+        .currenciesListOpt {
+            position: relative; width: 40%; border: none; background-color: azure;
+            padding: 10px; font-size: 1rem; color: rgb(5, 148, 196);
+            appearance: none;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6"><path fill="none" stroke="%23333" stroke-width="2" d="M1 1l4 4 4-4"/></svg>');
+            background-repeat: no-repeat; background-position: right 10px center;
+        }
+        .convert { position: relative; width: fit-content; display: flex; margin: 20px auto; }
+        .convert button {
+            width: 150px; border: none; border-radius: 5px; background-color: rgb(15, 88, 172);
+            color: whitesmoke; padding: 10px; font-size: 1.2rem; cursor: pointer;
+        }
+        .weather_details {
+            position: relative; width: 40%; border: 2px solid crimson; border-radius: 5px;
+            background-color: aliceblue; margin: 40px auto; padding: 10px;
+        }
+        #title {
+            position: relative; background-color: crimson; color: whitesmoke;
+            padding: 10px; border-radius: 5px; width: fit-content; font-size: 1.3rem;
+            margin: 0 auto 15px; top: -30px;
+        }
+        .weather_details h4 { font-size: 1.15rem; padding-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="head">
+            <h1>WELCOME TO MY OWN CURRENCY CONVERTER</h1>
+        </div>
+        <div class="currencyList">
+            <select name="currencies1" id="currencies1" class="currenciesListOpt">
+                <option value="" disabled selected>Select a Currency</option>
+            </select>
+            <select name="currencies2" id="currencies2" class="currenciesListOpt">
+                <option value="" disabled selected>Select a Currency</option>
+            </select>
+        </div>
+        <div class="textboxes">
+            <input type="number" id="input" placeholder="Enter Value">
+            <input type="text" id="output">
+        </div>
+        <div class="weather_details">
+            <h3 id="title">Weather Report</h3>
+            <h4 id="temperature">Temperature : </h4>
+            <h4 id="humidity">Humidity : </h4>
+            <h4 id="wind_speed">Wind Speed : </h4>
+        </div>
+    </div>
+    <script src="./Fetch_API_Currency_Converter.js"></script>
+    <script src="./Show_Weather_of_Current_Location.js"></script>
+    <script src="./Get_IP_Addreess.js"></script>
+</body>
+</html>
