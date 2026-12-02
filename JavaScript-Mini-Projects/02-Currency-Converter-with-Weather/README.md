@@ -2,6 +2,10 @@
 
 A browser-based JavaScript mini project that combines currency conversion with a current-location weather report.
 
+## Application Screenshot
+
+![Currency Converter with current-location weather](screenshots/currency-converter.webp)
+
 ## Features
 
 - Loads currency codes and names from a public currency API.
@@ -42,7 +46,7 @@ For best results, run through a local development server and allow location acce
 - The IP-based location result is currently written to the console, not displayed in the page.
 - The weather panel reports wind speed with the unit label `mm` in the original implementation; this label should be corrected to the API's wind-speed unit.
 - API availability and rate data depend on the external services.
-- This repository contains the files used by the page. Separate experimental POST/local-storage scripts from the archive are not included because they are not connected to this application; the local-storage experiment also contained personal sample data.
+- Separate experimental POST/local-storage scripts from the archive are not included because they are not connected to this application; the local-storage experiment also contained personal sample data.
 
 ## Learning focus
 
