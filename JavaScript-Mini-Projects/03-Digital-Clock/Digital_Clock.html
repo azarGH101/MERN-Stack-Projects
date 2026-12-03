@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Digital_Clock.css" type="text/css">
+    <title>My Own Digital Clock</title>
+</head>
+<body>
+    <noscript><h2>This web page needs JavaScript to work properly.</h2></noscript>
+    <main class="wrapper">
+        <h1 id="title">Digital Clock</h1>
+        <section id="clock" aria-label="Current time">
+            <div class="time"><h2 id="hour"></h2></div>
+            <div class="colon" aria-hidden="true"><h2>:</h2></div>
+            <div class="time"><h2 id="min"></h2></div>
+            <div class="colon" aria-hidden="true"><h2>:</h2></div>
+            <div class="time"><h2 id="sec"></h2></div>
+            <div id="period"><h2 id="phead"></h2></div>
+        </section>
+        <section id="date" aria-label="Current date">
+            <div class="date"><h2 id="dated"></h2></div>
+            <div class="hypen" aria-hidden="true"><h2>-</h2></div>
+            <div class="date"><h2 id="month"></h2></div>
+            <div class="hypen" aria-hidden="true"><h2>-</h2></div>
+            <div class="date" id="yearbox"><h2 id="year"></h2></div>
+            <div class="day"><h2 id="day"></h2></div>
+        </section>
+    </main>
+    <script src="./Digital_Clock.js" defer></script>
+</body>
+</html>

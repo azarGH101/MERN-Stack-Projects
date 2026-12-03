@@ -1,0 +1,15 @@
+* { padding:0; margin:0; box-sizing:border-box; }
+body { min-height:100vh; padding:24px; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background:linear-gradient(90deg,rgba(146,59,217,1) 0%,rgba(163,63,250,1) 40%,rgba(239,0,255,1) 100%); }
+.wrapper { width:min(100%,1000px); margin:clamp(32px,12vh,120px) auto; }
+#title { color:whitesmoke; font-size:clamp(2rem,6vw,4rem); text-align:center; padding:36px 0 48px; }
+#clock,#date { display:flex; justify-content:center; align-items:center; gap:clamp(6px,1.5vw,18px); margin-bottom:30px; }
+#clock .time { display:flex; justify-content:center; align-items:center; width:clamp(62px,10vw,100px); height:clamp(62px,10vw,100px); flex:0 1 100px; background:whitesmoke; border-radius:10px; }
+#date .date { display:flex; justify-content:center; align-items:center; width:clamp(42px,6vw,60px); height:50px; background:whitesmoke; border-radius:8px; }
+#date #yearbox { width:clamp(82px,12vw,125px); }
+#day { display:flex; width:clamp(100px,15vw,150px); min-height:50px; padding:4px; background:whitesmoke; justify-content:center; align-items:center; text-align:center; border-radius:8px; }
+#date .hypen,#clock .colon { color:whitesmoke; font-size:clamp(1.5rem,5vw,3.5rem); }
+#clock #period { display:flex; width:clamp(52px,7vw,75px); min-height:50px; justify-content:center; align-items:center; border-radius:8px; }
+#clock #phead { font-size:clamp(1.2rem,3vw,2rem); }
+#clock h2,#date h2 { text-align:center; font-size:clamp(1rem,4vw,3rem); }
+#date h2 { font-size:clamp(.8rem,2vw,1.25rem); }
+@media(max-width:560px) { body{padding:12px;} .wrapper{margin:8vh auto;} #title{padding:28px 0 36px;} #clock,#date{gap:5px;} #date .hypen{font-size:1.4rem;} #day{font-size:.75rem;} }
