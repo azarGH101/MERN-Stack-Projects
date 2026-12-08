@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple electricity bill calculator using tiered per-unit rates.">
+  <title>EB Bill Calculator</title>
+  <link rel="stylesheet" href="./EB_Bill_Calculator.css">
+  <script src="./EB_BIll_Calculator.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <p class="eyebrow">JAVASCRIPT MINI PROJECT · 04</p>
+    <h1>Electricity Bill Calculator</h1>
+    <p class="intro">Enter your electricity consumption to estimate the bill using the sample slab rates below.</p>
+    <form id="bill-form" novalidate>
+      <label for="inp">Units consumed</label>
+      <div class="input-row">
+        <input type="number" id="inp" name="units" min="0" step="any" inputmode="decimal" placeholder="e.g. 180" aria-describedby="unit-help error-message">
+        <span>units</span>
+      </div>
+      <p id="unit-help" class="hint">Enter a value greater than or equal to zero.</p>
+      <p id="error-message" class="error" role="alert" aria-live="polite"></p>
+      <button type="submit">Calculate bill</button>
+    </form>
+    <section class="result-card" aria-live="polite" aria-atomic="true">
+      <p class="result-label">Estimated bill amount</p>
+      <output id="bill" for="inp">₹ 0.00</output>
+    </section>
+    <section class="slabs" aria-label="Calculation rates">
+      <h2>Sample unit rates</h2>
+      <ul>
+        <li><span>First 50 units</span><strong>₹0.75 / unit</strong></li>
+        <li><span>Next 100 units</span><strong>₹1.00 / unit</strong></li>
+        <li><span>Next 100 units</span><strong>₹1.30 / unit</strong></li>
+        <li><span>Above 250 units</span><strong>₹1.50 / unit</strong></li>
+      </ul>
+      <p class="disclaimer">These are the sample rates defined in this learning project, not a statement of current official electricity tariffs.</p>
+    </section>
+  </main>
+</body>
+</html>
