@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find the longest and shortest words in a text string.">
+  <title>Find Longest and Smallest Word</title>
+  <link rel="stylesheet" href="./Find_Longest_String.css">
+  <script src="./Find_Longest_String.js" defer></script>
+</head>
+<body>
+  <main class="wrapper">
+    <p class="eyebrow">JAVASCRIPT MINI PROJECT · 05</p>
+    <h1 id="topic">Find the Longest and Smallest Word</h1>
+    <p class="intro">Enter a sentence to identify its longest and shortest words.</p>
+    <form id="word-form" novalidate>
+      <label for="inptxt">Enter your text</label>
+      <textarea id="inptxt" name="input-text" rows="4" placeholder="Example: JavaScript makes web development interactive"></textarea>
+      <p id="error-message" class="error" role="alert" aria-live="polite"></p>
+      <div class="action">
+        <button type="button" id="longest-btn">Get Longest Word</button>
+        <button type="button" id="smallest-btn" class="secondary">Get Smallest Word</button>
+      </div>
+      <label for="outtxt">Result</label>
+      <input id="outtxt" type="text" readonly placeholder="Your result will appear here">
+    </form>
+    <p class="note">Words are separated by whitespace. Punctuation remains part of a word.</p>
+  </main>
+</body>
+</html>

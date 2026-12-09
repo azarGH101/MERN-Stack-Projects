@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#ffedd8"/>
+<rect x="165" y="70" width="870" height="660" rx="26" fill="#7b2d24"/>
+<text x="225" y="130" fill="#ffd8aa" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">JAVASCRIPT MINI PROJECT · 05</text>
+<text x="225" y="195" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">Find Longest and Smallest Word</text>
+<text x="225" y="240" fill="#f7dfd8" font-family="Arial,sans-serif" font-size="21">Enter a sentence to identify its longest or shortest word.</text>
+<text x="225" y="305" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">Enter your text</text>
+<rect x="225" y="326" width="750" height="105" rx="10" fill="#fff"/>
+<text x="250" y="370" fill="#26343b" font-family="Arial,sans-serif" font-size="21">JavaScript makes web development interactive</text>
+<rect x="225" y="463" width="355" height="60" rx="9" fill="#16864b"/>
+<text x="402" y="501" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">Get Longest Word</text>
+<rect x="600" y="463" width="375" height="60" rx="9" fill="#245b9a"/>
+<text x="787" y="501" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">Get Smallest Word</text>
+<text x="225" y="585" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">Result</text>
+<rect x="225" y="606" width="750" height="65" rx="9" fill="#fff8ed"/>
+<text x="250" y="648" fill="#26343b" font-family="Arial,sans-serif" font-size="24" font-weight="700">development</text>
+</svg>
