@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore JavaScript form elements, radio buttons, checkboxes, select options, and FormData.">
+  <title>Accessing Form Elements with JavaScript</title>
+  <link rel="stylesheet" href="./AccessingFormElements.css">
+  <script src="./AccessingFormElements.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">DOM MANIPULATION PROJECT · 01</p>
+      <h1>Accessing Form Elements</h1>
+      <p>Practise selecting, reading, updating, and serializing HTML form controls with JavaScript.</p>
+    </header>
+
+    <form id="feedback-form" name="feedback">
+      <section class="form-section">
+        <h2>Personal details</h2>
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input type="text" name="fullName" id="fullName" placeholder="Enter your full name" required>
+        </div>
+        <div class="field">
+          <label for="emailId">Email address</label>
+          <input type="email" name="emailId" id="emailId" placeholder="you@example.com" required>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Feedback type</h2>
+        <fieldset>
+          <legend>Choose one option</legend>
+          <label class="choice"><input type="radio" name="feedType" value="General Feedback" required> General feedback</label>
+          <label class="choice"><input type="radio" name="feedType" value="Technical Feedback"> Technical feedback</label>
+          <label class="choice"><input type="radio" name="feedType" value="Contribution"> Contribution</label>
+        </fieldset>
+      </section>
+
+      <section class="form-section">
+        <h2>Favourite fruit</h2>
+        <div class="field">
+          <label for="fruitsList">Select a fruit</label>
+          <select name="fruit" id="fruitsList" required>
+            <option value="">-- Select a fruit --</option>
+            <option value="Apple">Apple</option>
+            <option value="Banana">Banana</option>
+            <option value="Orange">Orange</option>
+          </select>
+        </div>
+        <div class="add-row">
+          <div class="field">
+            <label for="newFruit">Add a fruit option</label>
+            <input type="text" id="newFruit" placeholder="Enter fruit name">
+          </div>
+          <button type="button" id="addFruitBtn" class="button secondary">Add option</button>
+          <button type="button" id="removeFruitBtn" class="button danger">Remove selected</button>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Backend technologies</h2>
+        <fieldset>
+          <legend>Select all that apply</legend>
+          <div class="choices-grid">
+            <label class="choice"><input type="checkbox" name="backend" value="Java"> Java</label>
+            <label class="choice"><input type="checkbox" name="backend" value="Golang"> Golang</label>
+            <label class="choice"><input type="checkbox" name="backend" value="Python"> Python</label>
+            <label class="choice"><input type="checkbox" name="backend" value="Node.js"> Node.js</label>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="form-section">
+        <h2>Comments</h2>
+        <div class="field">
+          <label for="comments">Your feedback</label>
+          <textarea name="comments" id="comments" rows="4" placeholder="Write your comments..." required></textarea>
+        </div>
+        <label class="choice"><input type="checkbox" name="terms" value="accepted" required> I accept the terms and conditions</label>
+      </section>
+
+      <button class="button primary submit" type="submit">Format form data</button>
+    </form>
+
+    <section class="output-section" aria-live="polite">
+      <h2>Form data output</h2>
+      <p id="status" class="status">Complete the form and select “Format form data”.</p>
+      <div class="output-grid">
+        <div><h3>Query string</h3><pre id="queryOutput">—</pre></div>
+        <div><h3>JSON</h3><pre id="jsonOutput">—</pre></div>
+      </div>
+    </section>
+    <p class="privacy-note">Learning demo only: form values are formatted in this page. They are not sent to a server or stored.</p>
+  </main>
+</body>
+</html>

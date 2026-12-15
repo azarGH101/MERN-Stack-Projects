@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f2f5fb"/>
+<rect x="130" y="45" width="940" height="710" rx="25" fill="#fff"/>
+<path d="M155 45h890a25 25 0 0 1 25 25v150H130V70a25 25 0 0 1 25-25" fill="#142b55"/>
+<text x="190" y="100" fill="#9fc3ff" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">DOM MANIPULATION PROJECT · 01</text>
+<text x="190" y="158" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">Accessing Form Elements</text>
+<text x="190" y="192" fill="#d5e1f5" font-family="Arial,sans-serif" font-size="18">Select, read, update and serialize HTML form controls.</text>
+<g font-family="Arial,sans-serif" fill="#142b55">
+<text x="190" y="258" font-size="22" font-weight="700">Personal details</text>
+<text x="190" y="292" font-size="16">Full name</text><rect x="190" y="305" width="385" height="48" rx="7" fill="#fff" stroke="#cbd5e1"/>
+<text x="207" y="336" font-size="16" fill="#718096">Alex Morgan</text>
+<text x="600" y="292" font-size="16">Email address</text><rect x="600" y="305" width="410" height="48" rx="7" fill="#fff" stroke="#cbd5e1"/>
+<text x="617" y="336" font-size="16" fill="#718096">alex@example.com</text>
+<text x="190" y="405" font-size="22" font-weight="700">Feedback type</text>
+<g font-size="16"><circle cx="202" cy="445" r="9" fill="#245bb5"/><circle cx="202" cy="445" r="4" fill="#fff"/><text x="220" y="451">General feedback</text><circle cx="410" cy="445" r="9" fill="#fff" stroke="#9aa9bb"/><text x="428" y="451">Technical feedback</text><circle cx="660" cy="445" r="9" fill="#fff" stroke="#9aa9bb"/><text x="678" y="451">Contribution</text></g>
+<text x="190" y="505" font-size="22" font-weight="700">Favourite fruit</text>
+<rect x="190" y="523" width="430" height="48" rx="7" fill="#fff" stroke="#cbd5e1"/><text x="207" y="554" font-size="16">Apple</text>
+<rect x="640" y="523" width="175" height="48" rx="7" fill="#087f70"/><text x="727" y="554" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Add option</text>
+<rect x="830" y="523" width="180" height="48" rx="7" fill="#b53b49"/><text x="920" y="554" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">Remove selected</text>
+<text x="190" y="625" font-size="22" font-weight="700">Backend technologies</text>
+<g font-size="16"><rect x="190" y="646" width="17" height="17" rx="3" fill="#245bb5"/><path d="m194 654 4 4 7-9" fill="none" stroke="#fff" stroke-width="2"/><text x="218" y="661">Java</text><rect x="330" y="646" width="17" height="17" rx="3" fill="#fff" stroke="#9aa9bb"/><text x="358" y="661">Golang</text><rect x="470" y="646" width="17" height="17" rx="3" fill="#245bb5"/><path d="m474 654 4 4 7-9" fill="none" stroke="#fff" stroke-width="2"/><text x="498" y="661">Python</text><rect x="630" y="646" width="17" height="17" rx="3" fill="#fff" stroke="#9aa9bb"/><text x="658" y="661">Node.js</text></g>
+<rect x="190" y="690" width="820" height="43" rx="8" fill="#245bb5"/><text x="600" y="718" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">Format form data</text>
+</g></svg>
