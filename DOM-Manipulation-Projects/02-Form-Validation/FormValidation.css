@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172b3a;background:#edf3ff}
+body{min-height:100vh;margin:0;padding:26px 14px;display:grid;place-items:center;background:radial-gradient(circle at top left,#fff 0,#edf3ff 52%,#e1e9ff 100%)}
+.page{width:min(100%,680px)}
+.form-card{padding:clamp(24px,5vw,42px);border-radius:22px;background:#fff;box-shadow:0 22px 60px #263e6b20;border:1px solid #dbe5f7}
+.eyebrow{margin:0 0 10px;color:#5b65d8;font-size:.74rem;font-weight:850;letter-spacing:.14em}
+h1{margin:0;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;color:#172b52}
+#welcome{color:#5b65d8}
+.intro{margin:12px 0 26px;color:#5e6c82;line-height:1.55}
+.field{margin:0 0 16px}
+label{display:block;margin-bottom:7px;font-weight:700;color:#263955}
+input[type=text],input[type=email],input[type=password]{display:block;width:100%;padding:13px 14px;border:1.5px solid #cbd5e5;border-radius:9px;background:#fbfcff;color:#172b3a;font:inherit}
+input:focus{outline:3px solid #c7d2fe;outline-offset:1px;border-color:#626bdc}
+input[aria-invalid=true]{border-color:#d9304f}
+.helper{margin:7px 0 0;color:#68778c;font-size:.78rem;line-height:1.45}
+.error{min-height:1.2em;margin:5px 0 0;color:#c62845;font-size:.82rem;font-weight:600}
+.terms{display:grid;grid-template-columns:18px 1fr;column-gap:10px;align-items:center;margin:18px 0}
+.terms input{width:17px;height:17px;margin:0;accent-color:#565fd2}
+.terms label{margin:0;font-weight:600}
+.terms .error{grid-column:2}
+button{width:100%;padding:14px 18px;border:0;border-radius:10px;background:#4d58cf;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+button:hover{background:#3c46b4}button:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px}
+.status{min-height:1.4em;margin:13px 0 0;color:#147a4b;font-weight:700;text-align:center}
+.page-note{margin:14px 6px 0;color:#64748b;font-size:.78rem;text-align:center;line-height:1.5}
+@media(max-width:440px){body{padding:12px}.form-card{padding:23px 18px;border-radius:16px}}
