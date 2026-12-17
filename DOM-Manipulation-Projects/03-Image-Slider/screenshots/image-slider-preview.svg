@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9faff"/><stop offset="1" stop-color="#dce5ff"/></linearGradient><linearGradient id="photo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8b4c8"/><stop offset=".5" stop-color="#8b8de0"/><stop offset="1" stop-color="#34577f"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<rect x="155" y="55" width="890" height="690" rx="28" fill="#fff" stroke="#dce3f4" stroke-width="3"/>
+<text x="215" y="112" fill="#6658d3" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">DOM MANIPULATION PROJECT · 03</text>
+<text x="215" y="170" fill="#172554" font-family="Arial,sans-serif" font-size="48" font-weight="700">Image Slider</text>
+<text x="215" y="207" fill="#64748b" font-family="Arial,sans-serif" font-size="20">Choose images and browse your gallery.</text>
+<rect x="215" y="245" width="770" height="360" rx="18" fill="url(#photo)"/>
+<circle cx="600" cy="415" r="128" fill="#fff" opacity=".17"/>
+<path d="M600 300 C510 350 495 440 600 535 C705 440 690 350 600 300Z" fill="#fff" opacity=".85"/>
+<path d="M600 535 Q600 450 600 385" stroke="#236c55" stroke-width="9" fill="none"/>
+<circle cx="600" cy="415" r="55" fill="#f6d5a9" opacity=".7"/>
+<circle cx="600" cy="415" r="27" fill="#f9f1e4"/>
+<circle cx="600" cy="415" r="11" fill="#d89a63"/>
+<circle cx="248" cy="425" r="27" fill="#172554" opacity=".8"/><path d="M257 410 L242 425 L257 440" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="952" cy="425" r="27" fill="#172554" opacity=".8"/><path d="M943 410 L958 425 L943 440" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="875" y="555" width="82" height="32" rx="16" fill="#172554" opacity=".85"/><text x="916" y="577" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="16">2 / 9</text>
+<rect x="330" y="640" width="280" height="58" rx="11" fill="#514ed1"/><text x="470" y="676" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">＋ Choose images</text>
+<rect x="630" y="640" width="210" height="58" rx="11" fill="#edf0ff"/><text x="735" y="676" text-anchor="middle" fill="#34416b" font-family="Arial,sans-serif" font-size="19" font-weight="700">Clear gallery</text>
+</svg>
