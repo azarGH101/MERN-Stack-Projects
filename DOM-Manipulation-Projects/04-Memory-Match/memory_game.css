@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#18233d;background:#eef2ff}
+body{min-height:100vh;margin:0;padding:28px 16px;display:grid;place-items:center;background:radial-gradient(circle at 15% 10%,#fff 0,#eef2ff 48%,#dce5ff 100%)}
+.game-shell{width:min(100%,700px)}.heading{text-align:center;margin-bottom:22px}.eyebrow{margin:0 0 8px;color:#635bd5;font-size:.73rem;font-weight:850;letter-spacing:.15em}
+h1{margin:0;color:#172554;font-size:clamp(2rem,6vw,3rem);line-height:1.1}.heading>p:last-child{margin:10px 0 0;color:#65728a;line-height:1.5}
+.game-panel{padding:clamp(14px,3vw,24px);border:1px solid #dce3f4;border-radius:22px;background:#fff;box-shadow:0 22px 65px #273b6b18}
+.stats{display:flex;align-items:center;gap:12px;margin-bottom:17px}.stat{min-width:84px;padding:9px 13px;border:1px solid #e3e8f5;border-radius:11px;background:#f8faff}
+.stat-label{display:block;color:#77839a;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em}.stat strong{display:block;margin-top:2px;color:#24345a;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.reset-button{margin-left:auto;padding:10px 15px;border:0;border-radius:10px;background:#eeeefe;color:#4847b8;font:inherit;font-weight:750;cursor:pointer}.reset-button:hover{background:#e0e0ff}
+.game-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2vw,13px)}
+.memory-card{display:grid;place-items:center;aspect-ratio:1;min-width:0;padding:8px;border:2px solid #d8def8;border-radius:14px;background:linear-gradient(145deg,#6664dc,#4949b9);color:#fff;cursor:pointer;box-shadow:0 4px 0 #34358c;transition:transform .16s ease,background .16s ease,border-color .16s ease}
+.memory-card:hover:not(:disabled){transform:translateY(-2px);background:linear-gradient(145deg,#7774ed,#5756c8)}.memory-card:focus-visible{outline:3px solid #f0a93b;outline-offset:3px}
+.card-back{font-size:clamp(1.2rem,5vw,2.2rem);font-weight:800;opacity:.95}.card-face{display:none;font-size:clamp(2rem,8vw,4.4rem);line-height:1;pointer-events:none}
+.memory-card.is-flipped,.memory-card.is-matched{background:#fff;border-color:#a8b6ed;box-shadow:0 4px 0 #d7def5}.memory-card.is-flipped .card-back,.memory-card.is-matched .card-back{display:none}.memory-card.is-flipped .card-face,.memory-card.is-matched .card-face{display:block}
+.memory-card.is-matched{border-color:#6cc7a0;background:#f0fff7;cursor:default}.memory-card:disabled{opacity:1}
+.game-message{min-height:1.4em;margin:17px 2px 0;color:#63718a;font-size:.88rem;text-align:center}.privacy-note{margin:14px 4px 0;color:#748096;font-size:.78rem;text-align:center}
+.win-dialog{width:min(calc(100% - 32px),420px);padding:0;border:0;border-radius:20px;box-shadow:0 25px 80px #14204755}.win-dialog::backdrop{background:#17255499;backdrop-filter:blur(4px)}
+.dialog-content{padding:32px 24px;text-align:center}.trophy{font-size:3rem}.dialog-content h2{margin:6px 0 10px;color:#172554}.dialog-content p:not(.eyebrow){color:#65728a}
+.play-again{margin-top:12px;padding:12px 22px;border:0;border-radius:10px;background:#514ed1;color:#fff;font:inherit;font-weight:750;cursor:pointer}
+@media(max-width:420px){body{padding:17px 9px}.game-panel{padding:12px;border-radius:16px}.memory-card{padding:4px;border-radius:10px}.stats{gap:7px}.stat{min-width:70px;padding:8px}.reset-button{padding:9px 11px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
