@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A classic Snake game built with Canvas and Vanilla JavaScript.">
+<title>Snake Game | JavaScript Project</title><link rel="stylesheet" href="./snake_game.css"><script src="./snake_game.js" defer></script>
+</head>
+<body>
+<main class="app">
+<header class="hero"><p class="eyebrow">DOM MANIPULATION PROJECT · 05</p><h1>Snake Game</h1><p>Eat the food, grow longer, and beat your high score.</p></header>
+<section class="game-card" aria-label="Snake game">
+<div class="score-row"><div class="score"><span>Score</span><strong id="current-score">0</strong></div><div class="score"><span>Best</span><strong id="high-score">0</strong></div></div>
+<div class="board-wrap"><canvas id="game-board" width="500" height="500" aria-label="Snake game board"></canvas><div class="overlay" id="overlay"><div class="overlay-box"><span class="overlay-icon" id="overlay-icon">🐍</span><h2 id="overlay-title">Ready to play?</h2><p id="overlay-message">Press Start or Enter to begin.</p><button id="overlay-start" type="button">Start game</button></div></div></div>
+<div class="actions"><button id="start-button" type="button">▶ Start</button><button id="pause-button" type="button" disabled>Ⅱ Pause</button><button id="restart-button" class="secondary" type="button">↻ Restart</button></div>
+<div class="mobile-controls" aria-label="Directional controls"><button data-direction="up" aria-label="Move up">↑</button><div><button data-direction="left" aria-label="Move left">←</button><button data-direction="down" aria-label="Move down">↓</button><button data-direction="right" aria-label="Move right">→</button></div></div>
+<p class="help" id="status" role="status" aria-live="polite">Use arrow keys or W A S D. Press Space to pause or resume.</p>
+</section><footer>Built with HTML · CSS · JavaScript Canvas · Local Storage</footer>
+</main>
+</body></html>
