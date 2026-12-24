@@ -1,55 +1,58 @@
 # Weather App
 
-A city-based weather application built with HTML, CSS, and Vanilla JavaScript. It uses the OpenCage Geocoding API to find a city's coordinates and the OpenWeatherMap API to retrieve current weather conditions.
-
-## Preview
-
-![Weather App preview](screenshots/weather-app-preview.svg)
+A city-based weather application built with HTML, CSS, and Vanilla JavaScript. It uses the OpenCage Geocoding API to resolve a city name into coordinates, then requests current conditions from OpenWeatherMap.
 
 ## Features
 
-- Search for weather by city name.
-- Submit searches using the button or Enter key.
-- Convert a city name into geographic coordinates with OpenCage.
-- Retrieve current conditions from OpenWeatherMap.
+- Search for a city using the form or Enter key.
+- Convert the city name into latitude and longitude with OpenCage.
+- Retrieve current weather from OpenWeatherMap.
 - Display temperature in Celsius, weather condition, humidity, and wind speed.
-- Loading, validation, and API error states.
-- Responsive layout for desktop and mobile.
+- Convert wind speed from metres per second to kilometres per hour.
+- Show loading, validation, not-found, and API error messages.
+- Cancel an earlier search if a newer search is started.
+- Responsive layout and accessible status announcements.
 
 ## Technologies
 
-HTML5 · CSS3 · Vanilla JavaScript · Fetch API · OpenCage Geocoding API · OpenWeatherMap API · DOM manipulation · async/await
+HTML5 · CSS3 · Vanilla JavaScript · Fetch API · URL / URLSearchParams · async/await · DOM manipulation
 
-## API configuration
+## API setup
 
-**Do not publish API keys.** The original uploaded archive included live-looking API credentials in `config.js`. That file is intentionally excluded from this public repository.
+This project requires API keys from [OpenCage](https://opencagedata.com/) and [OpenWeatherMap](https://openweathermap.org/api).
 
-1. Create an API key with [OpenCage](https://opencagedata.com/) and [OpenWeatherMap](https://openweathermap.org/api).
-2. Copy `config.example.js` and rename the copy to `config.js`.
-3. Replace the placeholders with your own keys.
-4. Open `index.html` in a browser and search for a city.
+1. Copy `config.example.js` and rename the copy to `config.js`.
+2. Add your own OpenCage and OpenWeatherMap API keys to `config.js`.
+3. Open `index.html` in a modern browser (or serve the folder with a local development server).
 
-The local `config.js` is excluded by `.gitignore`. Browser-based API keys are still visible to users in client-side applications, so restrict keys by provider-supported usage limits and domains where possible. For production, proxy API requests through a backend and keep secrets server-side.
+Example configuration:
+
+```js
+window.CONFIG = {
+  geocodeAPIKey: "YOUR_OPENCAGE_API_KEY",
+  weatherAPIKey: "YOUR_OPENWEATHERMAP_API_KEY"
+};
+```
+
+The real `config.js` is excluded by `.gitignore`. Never commit API credentials. Because this is a browser-only learning project, keys used in client-side JavaScript can still be inspected by visitors. Restrict keys by provider settings and usage limits. For production, proxy API requests through a backend and keep credentials in server-side environment variables.
 
 ## How it works
 
-1. The user enters a city and submits the search form.
-2. The app sends the city name to OpenCage and reads the returned latitude and longitude.
-3. The coordinates are sent to OpenWeatherMap with metric units enabled.
-4. The app creates and updates the report using DOM elements and `textContent`.
+1. The user submits a city name.
+2. The application sends the name to OpenCage and reads the first matching result.
+3. The returned latitude and longitude are passed to OpenWeatherMap.
+4. The app converts Kelvin to Celsius and metres per second to kilometres per hour.
+5. Weather details are rendered into the page using DOM updates.
 
 ## Improvements made during review
 
-- Removed the exposed API credentials from the public project.
-- Added a safe configuration template and Git ignore rule.
-- Replaced chained promise callbacks with async/await.
-- Added HTTP status and API error handling, including invalid key and rate-limit messages.
-- Encoded query parameters with `URLSearchParams`.
-- Used `textContent` and DOM node creation instead of injecting city names into HTML.
-- Added loading state, empty state, validation, and accessible status messaging.
-- Used the API's metric unit option rather than manually converting Kelvin.
-- Improved responsive layout and semantic form handling.
+- Removed console logging of user input and API response objects.
+- Replaced HTML string injection with safe `textContent` updates.
+- Added HTTP response validation and readable error handling.
+- Added an API configuration example and excluded the real local config file.
+- Added form submission support, input validation, loading state, and cancellation of stale requests.
+- Added a responsive and accessible result/status layout.
 
 ## Learning focus
 
-Fetch API, async/await, HTTP responses, API integration, geocoding, DOM creation, form events, error handling, and client-side credential hygiene.
+Working with multiple REST APIs, asynchronous JavaScript, Fetch API, JSON responses, URLSearchParams, DOM manipulation, unit conversion, error handling, and client-side credential hygiene.
