@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Search for a city and view current weather conditions using OpenCage and OpenWeatherMap APIs.">
+<title>Weather App | JavaScript Project</title><link rel="stylesheet" href="./style.css"><script src="./config.js" defer></script><script src="./script.js" defer></script>
+</head>
+<body><main class="app">
+<header class="hero"><p class="eyebrow">DOM MANIPULATION PROJECT · 06</p><h1>Weather Now</h1><p>Current conditions, wherever you want to check.</p></header>
+<section class="weather-card" aria-label="Weather search and report">
+<form class="search" id="weather-form"><label class="sr-only" for="cityName">City name</label><input id="cityName" name="city" type="search" placeholder="Enter a city name" autocomplete="off" required maxlength="100"><button id="search" type="submit" aria-label="Search weather">Search</button></form>
+<div class="weather-content" id="weather-content" aria-live="polite"><div class="empty-state"><span aria-hidden="true">☀️</span><h2>Check the weather</h2><p>Enter a city to see its current weather report.</p></div></div>
+</section><footer>Built with HTML · CSS · JavaScript · Fetch API</footer>
+</main></body></html>
